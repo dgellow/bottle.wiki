@@ -7,4 +7,9 @@
      (if (:ok? response)
          “done”
           (format “nope, see why: %s” (:message response)))
+
+(bot/register 
+  welcome-email)
+
+(bot/start!)
 ```
